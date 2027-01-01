@@ -1,0 +1,22 @@
+{
+  "id": "carl-rpg-private-compendiums",
+  "title": "Carl-RPG Private Compendiums",
+  "description": "Converted mobs, items, achievements, and loot boxes for the Carl-RPG Foundry system, with a character-sheet control for removing awarded achievements.",
+  "version": "1.0.0",
+  "compatibility": { "minimum": "14", "verified": "14" },
+  "authors": [{ "name": "Chris" }],
+  "systems": ["carl-rpg"],
+  "manifest": "https://raw.githubusercontent.com/Kellender13/carl-rpg-private-compendiums/main/module.json",
+  "download": "https://github.com/Kellender13/carl-rpg-private-compendiums/releases/latest/download/Carl-RPG-Private-Compendiums-v1.0.0.zip",
+  "esmodules": ["scripts/main.mjs"],
+  "styles": ["styles/module.css"],
+  "packs": [
+    { "name": "mobs", "label": "Carl-RPG Compendiums - Mobs", "path": "packs/mobs.db", "type": "Actor", "system": "carl-rpg" },
+    { "name": "gear-consumables", "label": "Carl-RPG Compendiums - Gear and Consumables", "path": "packs/gear-consumables.db", "type": "Item", "system": "carl-rpg" },
+    { "name": "skills-spells", "label": "Carl-RPG Compendiums - Skills and Spells", "path": "packs/skills-spells.db", "type": "Item", "system": "carl-rpg" },
+    { "name": "classes-races", "label": "Carl-RPG Compendiums - Classes and Races", "path": "packs/classes-races.db", "type": "Item", "system": "carl-rpg" },
+    { "name": "achievements", "label": "Carl-RPG Compendiums - Achievements", "path": "packs/achievements.db", "type": "Item", "system": "carl-rpg" },
+    { "name": "lootboxes", "label": "Carl-RPG Compendiums - Loot Boxes", "path": "packs/lootboxes.db", "type": "Actor", "system": "carl-rpg" }
+  ]
+}
+
