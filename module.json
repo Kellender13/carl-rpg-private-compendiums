@@ -2,7 +2,7 @@
   "id": "carl-rpg-private-compendiums",
   "title": "Carl-RPG Private Compendiums",
   "description": "Organized Carl-RPG mobs, mundane and magical equipment, consumables, achievements, loot boxes, four Floor 1-2 neighborhoods, and a GM achievement-flash macro. Item bonuses are stored as structured Carl-RPG effects.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -16,7 +16,7 @@
     "carl-rpg"
   ],
   "manifest": "https://raw.githubusercontent.com/Kellender13/carl-rpg-private-compendiums/main/module.json",
-  "download": "https://github.com/Kellender13/carl-rpg-private-compendiums/releases/latest/download/Carl-RPG-Private-Compendiums-v1.0.2.zip",
+  "download": "https://github.com/Kellender13/carl-rpg-private-compendiums/releases/latest/download/Carl-RPG-Private-Compendiums-v1.0.3.zip",
   "esmodules": [
     "scripts/main.mjs"
   ],

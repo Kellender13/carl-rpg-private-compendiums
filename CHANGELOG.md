@@ -1,3 +1,8 @@
+## 1.0.3
+
+- Refined the neighborhood PDF layout to keep every section and footer within its page.
+- Bumped the module version for the corrected release package.
+
 ## 1.0.2
 
 - Added four original Floor 1-2 neighborhood Journal compendiums, 12 mobs with attacks, and 12 tiered treasure items.
@@ -21,3 +26,4 @@
 - Added 238 achievements using Carl-RPG's existing tier badge artwork.
 - Added 407 loot boxes as Carl-RPG `lootBox` Actors.
 - Added a GM-only, confirmation-protected action on crawler sheets to remove an awarded achievement copy.
+
