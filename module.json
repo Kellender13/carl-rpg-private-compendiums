@@ -1,22 +1,190 @@
 {
   "id": "carl-rpg-private-compendiums",
   "title": "Carl-RPG Private Compendiums",
-  "description": "Converted mobs, items, achievements, and loot boxes for the Carl-RPG Foundry system, with a character-sheet control for removing awarded achievements.",
-  "version": "1.0.1",
-  "compatibility": { "minimum": "14", "verified": "14" },
-  "authors": [{ "name": "Chris" }],
-  "systems": ["carl-rpg"],
+  "description": "Organized Carl-RPG mobs, mundane and magical equipment, consumables, achievements, loot boxes, four Floor 1-2 neighborhoods, and a GM achievement-flash macro. Item bonuses are stored as structured Carl-RPG effects.",
+  "version": "1.0.2",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Chris"
+    }
+  ],
+  "systems": [
+    "carl-rpg"
+  ],
   "manifest": "https://raw.githubusercontent.com/Kellender13/carl-rpg-private-compendiums/main/module.json",
-  "download": "https://github.com/Kellender13/carl-rpg-private-compendiums/releases/latest/download/Carl-RPG-Private-Compendiums-v1.0.1.zip",
-  "esmodules": ["scripts/main.mjs"],
-  "styles": ["styles/module.css"],
+  "download": "https://github.com/Kellender13/carl-rpg-private-compendiums/releases/latest/download/Carl-RPG-Private-Compendiums-v1.0.2.zip",
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/module.css"
+  ],
   "packs": [
-    { "name": "mobs", "label": "Carl-RPG Compendiums - Mobs", "path": "packs/mobs.db", "type": "Actor", "system": "carl-rpg" },
-    { "name": "gear-consumables", "label": "Carl-RPG Compendiums - Gear and Consumables", "path": "packs/gear-consumables.db", "type": "Item", "system": "carl-rpg" },
-    { "name": "skills-spells", "label": "Carl-RPG Compendiums - Skills and Spells", "path": "packs/skills-spells.db", "type": "Item", "system": "carl-rpg" },
-    { "name": "classes-races", "label": "Carl-RPG Compendiums - Classes and Races", "path": "packs/classes-races.db", "type": "Item", "system": "carl-rpg" },
-    { "name": "achievements", "label": "Carl-RPG Compendiums - Achievements", "path": "packs/achievements.db", "type": "Item", "system": "carl-rpg" },
-    { "name": "lootboxes", "label": "Carl-RPG Compendiums - Loot Boxes", "path": "packs/lootboxes.db", "type": "Actor", "system": "carl-rpg" }
-  ]
+    {
+      "name": "mobs-a-d",
+      "label": "Carl-RPG Mobs - A to D",
+      "path": "packs/mobs-a-d.db",
+      "type": "Actor",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "mobs-e-h",
+      "label": "Carl-RPG Mobs - E to H",
+      "path": "packs/mobs-e-h.db",
+      "type": "Actor",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "mobs-i-l",
+      "label": "Carl-RPG Mobs - I to L",
+      "path": "packs/mobs-i-l.db",
+      "type": "Actor",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "mobs-m-p",
+      "label": "Carl-RPG Mobs - M to P",
+      "path": "packs/mobs-m-p.db",
+      "type": "Actor",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "mobs-q-r",
+      "label": "Carl-RPG Mobs - Q to R",
+      "path": "packs/mobs-q-r.db",
+      "type": "Actor",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "mobs-s-t",
+      "label": "Carl-RPG Mobs - S to T",
+      "path": "packs/mobs-s-t.db",
+      "type": "Actor",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "mobs-u-z",
+      "label": "Carl-RPG Mobs - U to Z",
+      "path": "packs/mobs-u-z.db",
+      "type": "Actor",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "mundane-gear",
+      "label": "Carl-RPG Items - Mundane Gear",
+      "path": "packs/mundane-gear.db",
+      "type": "Item",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "mundane-weapons",
+      "label": "Carl-RPG Items - Mundane Weapons",
+      "path": "packs/mundane-weapons.db",
+      "type": "Item",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "mundane-armor",
+      "label": "Carl-RPG Items - Mundane Armor",
+      "path": "packs/mundane-armor.db",
+      "type": "Item",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "magical-gear",
+      "label": "Carl-RPG Items - Unique Magical Gear",
+      "path": "packs/magical-gear.db",
+      "type": "Item",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "magical-weapons",
+      "label": "Carl-RPG Items - Magical Weapons",
+      "path": "packs/magical-weapons.db",
+      "type": "Item",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "magical-armor",
+      "label": "Carl-RPG Items - Magical Armor",
+      "path": "packs/magical-armor.db",
+      "type": "Item",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "generic-enchanted",
+      "label": "Carl-RPG Items - Generic Enchanted Templates",
+      "path": "packs/generic-enchanted.db",
+      "type": "Item",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "consumables-potions",
+      "label": "Carl-RPG Items - Potions and Doses",
+      "path": "packs/consumables-potions.db",
+      "type": "Item",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "consumables-scrolls",
+      "label": "Carl-RPG Items - Scrolls",
+      "path": "packs/consumables-scrolls.db",
+      "type": "Item",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "consumables-other",
+      "label": "Carl-RPG Items - Other Consumables",
+      "path": "packs/consumables-other.db",
+      "type": "Item",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "skills-spells",
+      "label": "Carl-RPG Compendiums - Skills and Spells",
+      "path": "packs/skills-spells.db",
+      "type": "Item",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "classes-races",
+      "label": "Carl-RPG Compendiums - Classes and Races",
+      "path": "packs/classes-races.db",
+      "type": "Item",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "achievements",
+      "label": "Carl-RPG Compendiums - Achievements",
+      "path": "packs/achievements.db",
+      "type": "Item",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "lootboxes",
+      "label": "Carl-RPG Compendiums - Loot Boxes",
+      "path": "packs/lootboxes.db",
+      "type": "Actor",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "neighborhoods",
+      "label": "Carl-RPG Compendiums - Floor 1 and 2 Neighborhoods",
+      "path": "packs/neighborhoods.db",
+      "type": "JournalEntry",
+      "system": "carl-rpg"
+    },
+    {
+      "name": "macros",
+      "label": "Carl-RPG Macros",
+      "path": "packs/macros.db",
+      "type": "Macro",
+      "system": "carl-rpg"
+    }
+  ],
+  "socket": true
 }
-

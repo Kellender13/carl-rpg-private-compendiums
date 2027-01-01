@@ -1,0 +1,49 @@
+.carl-achievement-row .carl-rpg-private-achievement-delete {
+  flex: 0 0 auto;
+  display: inline-flex !important;
+  align-items: center;
+  gap: 0.25rem;
+  margin-inline-start: auto;
+  padding: 0.15rem 0.4rem;
+  color: var(--color-text-dark-secondary, #777) !important;
+  background: transparent !important;
+  border: 1px solid currentColor !important;
+  border-radius: 0.25rem;
+  font: inherit;
+  font-size: 0.8em;
+  opacity: 1 !important;
+}
+.carl-achievement-row .carl-rpg-private-achievement-delete:hover,
+.carl-achievement-row .carl-rpg-private-achievement-delete:focus-visible {
+  color: var(--color-level-error, #b00);
+}
+
+.carl-new-achievement-flash {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  background: radial-gradient(ellipse, rgb(8 10 16 / 35%) 0%, rgb(8 10 16 / 0%) 72%);
+  animation: carl-achievement-flash var(--carl-achievement-duration, 5000ms) ease-in-out forwards;
+}
+
+.carl-new-achievement-flash img {
+  display: block;
+  width: min(62vw, 560px);
+  max-height: 72vh;
+  object-fit: contain;
+  filter: drop-shadow(0 0 22px #ffca4c) drop-shadow(0 0 54px #b72d21);
+  animation: carl-achievement-badge 950ms ease-in-out infinite alternate;
+}
+
+@keyframes carl-achievement-flash {
+  0%, 90% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@keyframes carl-achievement-badge {
+  from { transform: scale(.88) rotate(-2deg); }
+  to { transform: scale(1.04) rotate(2deg); }
+}
